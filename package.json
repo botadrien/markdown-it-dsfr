@@ -1,0 +1,35 @@
+{
+  "name": "markdown-it-dsfr",
+  "version": "1.0.0",
+  "description": "Conteneurs Markdown pour le Système de Design de l'État (DSFR) : alertes, encadrés, mises en exergue, citations, accordéons, étapes numérotées, tuiles.",
+  "keywords": ["markdown-it", "markdown-it-plugin", "dsfr", "gouvfr"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/botadrien/markdown-it-dsfr.git"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./syntax": "./syntax.js",
+    "./dsfr-content.css": "./dsfr-content.css"
+  },
+  "files": ["index.js", "containers.js", "syntax.js", "dsfr-content.css"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "markdown-it": ">=13"
+  },
+  "dependencies": {
+    "markdown-it-anchor": "^8.6.7",
+    "markdown-it-container": "^4.0.0"
+  },
+  "devDependencies": {
+    "@sindresorhus/slugify": "1.1.2",
+    "markdown-it": "14.1.0"
+  }
+}
